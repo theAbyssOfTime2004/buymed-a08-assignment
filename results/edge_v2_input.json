@@ -1,0 +1,10 @@
+[
+  {"id": "f1", "subtotal": 1000000, "shipping": 30000, "eligible": 1000000},
+  {"id": "f2", "subtotal": 1000000, "shipping": 30000, "eligible": 700000},
+  {"id": "f3", "subtotal": 2000000, "shipping": 50000, "eligible": 100000},
+  {"id": "f4", "subtotal": 800000, "shipping": 30000, "eligible": 560000},
+  {"id": "f5", "subtotal": 800000, "shipping": 30000, "eligible": 560001},
+  {"id": "f6", "subtotal": 100000, "shipping": 0, "eligible": 100001},
+  {"id": "f7", "subtotal": 100000, "shipping": 0},
+  {"id": "f8", "subtotal": 100000, "shipping": 0, "eligible": true}
+]

@@ -1,0 +1,73 @@
+test_duplicate_beats_status (test_bai1.PriorityAndRules) ... ok
+test_duplicate_keeps_first_even_if_first_was_excluded (test_bai1.PriorityAndRules) ... ok
+test_missing_beats_negative_and_currency_checks (test_bai1.PriorityAndRules) ... ok
+test_negative_beats_currency (test_bai1.PriorityAndRules) ... ok
+test_non_integer_amount_fails_loudly (test_bai1.PriorityAndRules) ... ok
+test_row_numbers_start_at_2 (test_bai1.PriorityAndRules) ... ok
+test_status_beats_missing_amount (test_bai1.PriorityAndRules) ... ok
+test_unsupported_currency (test_bai1.PriorityAndRules) ... ok
+test_usd_converted (test_bai1.PriorityAndRules) ... ok
+test_valid_vnd (test_bai1.PriorityAndRules) ... ok
+test_zero_is_valid (test_bai1.PriorityAndRules) ... ok
+test_counts (test_bai1.RealData) ... ok
+test_invariants (test_bai1.RealData) ... ok
+test_naive_report_number_reproduced (test_bai1.RealData)
+Con số sai trong report.txt = cộng thẳng cột amount. ... ok
+test_reason_counts_hand_computed (test_bai1.RealData) ... ok
+test_specific_rows (test_bai1.RealData) ... ok
+test_submitted_files_match_code (test_bai1.RealData) ... ok
+test_summary_hand_computed (test_bai1.RealData) ... ok
+test_empty_array (test_v1.CommandLine) ... ok
+test_invalid_json_exit_code (test_v1.CommandLine) ... ok
+test_not_an_array_exit_code (test_v1.CommandLine) ... ok
+test_sample_file (test_v1.CommandLine) ... ok
+test_stdin (test_v1.CommandLine) ... ok
+test_cap_boundary (test_v1.Discount) ... ok
+test_discount_not_applied_on_shipping (test_v1.Discount) ... ok
+test_exactly_threshold_has_no_discount (test_v1.Discount) ... ok
+test_just_above_threshold (test_v1.Discount) ... ok
+test_just_below_threshold (test_v1.Discount) ... ok
+test_rounds_down (test_v1.Discount) ... ok
+test_small (test_v1.Discount) ... ok
+test_zero_subtotal (test_v1.Discount) ... ok
+test_exactly_at_threshold (test_v1.FreeShipping) ... ok
+test_free_shipping_based_on_pre_discount_subtotal (test_v1.FreeShipping) ... ok
+test_just_below (test_v1.FreeShipping) ... ok
+test_voucher_always_zero (test_v1.FreeShipping) ... ok
+test_zero_shipping_input (test_v1.FreeShipping) ... ok
+test_bad_order_does_not_stop_array (test_v1.Validation) ... ok
+test_bad_shipping_values (test_v1.Validation) ... ok
+test_bad_subtotal_values (test_v1.Validation) ... ok
+test_error_result_has_only_id_and_error (test_v1.Validation) ... ok
+test_extra_fields_ignored (test_v1.Validation) ... ok
+test_missing_fields (test_v1.Validation) ... ok
+test_non_dict_element_does_not_crash (test_v1.Validation) ... ok
+test_non_string_id_is_invalid (test_v1.Validation) ... ok
+test_upper_bound_ok (test_v1.Validation) ... ok
+test_boundaries_grid (test_v2.BackwardCompatibility) ... ok
+test_invalid_cases_agree_when_eligible_equals_subtotal (test_v2.BackwardCompatibility) ... ok
+test_random_orders (test_v2.BackwardCompatibility) ... ok
+test_bad_input_exit_code (test_v2.CommandLine) ... ok
+test_sample_file (test_v2.CommandLine) ... ok
+test_stdin_mixed (test_v2.CommandLine) ... ok
+test_cap_applies_to_eligible_discount (test_v2.EligibleDrivesDiscount) ... ok
+test_discount_uses_eligible_not_subtotal (test_v2.EligibleDrivesDiscount) ... ok
+test_eligible_below_threshold_no_discount_even_if_subtotal_high (test_v2.EligibleDrivesDiscount) ... ok
+test_eligible_just_above_threshold (test_v2.EligibleDrivesDiscount) ... ok
+test_eligible_zero (test_v2.EligibleDrivesDiscount) ... ok
+test_bad_eligible_values (test_v2.EligibleValidation) ... ok
+test_bad_order_does_not_stop_array (test_v2.EligibleValidation) ... ok
+test_eligible_equal_to_subtotal_ok (test_v2.EligibleValidation) ... ok
+test_eligible_greater_than_subtotal_invalid (test_v2.EligibleValidation) ... ok
+test_extra_fields_ignored (test_v2.EligibleValidation) ... ok
+test_invalid_subtotal_still_invalid (test_v2.EligibleValidation) ... ok
+test_missing_eligible (test_v2.EligibleValidation) ... ok
+test_big_eligible_but_subtotal_equals_it (test_v2.ShippingAndTotalStillUseSubtotal) ... ok
+test_free_shipping_boundary_uses_subtotal (test_v2.ShippingAndTotalStillUseSubtotal) ... ok
+test_free_shipping_even_if_eligible_small (test_v2.ShippingAndTotalStillUseSubtotal) ... ok
+test_voucher_zero (test_v2.ShippingAndTotalStillUseSubtotal) ... ok
+
+----------------------------------------------------------------------
+Ran 67 tests in 0.575s
+
+OK

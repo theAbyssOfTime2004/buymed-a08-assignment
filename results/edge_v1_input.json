@@ -1,0 +1,12 @@
+[
+  {"id": "e1", "subtotal": 560000, "shipping": 30000},
+  {"id": "e2", "subtotal": 560001, "shipping": 30000},
+  {"id": "e3", "subtotal": 1000000, "shipping": 30000},
+  {"id": "e4", "subtotal": 1140000, "shipping": 30000},
+  {"id": "e5", "subtotal": true, "shipping": 30000},
+  {"id": "e6", "subtotal": "100", "shipping": 0},
+  {"id": "e7", "subtotal": 100.5, "shipping": 0},
+  {"id": "e8", "subtotal": null, "shipping": 0},
+  {"id": "e9", "subtotal": 1000000001, "shipping": 0},
+  {"id": "e10", "subtotal": 100, "shipping": 0, "note": "trường dư"}
+]
